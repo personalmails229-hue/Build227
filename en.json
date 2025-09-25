@@ -1,0 +1,14 @@
+{
+  "app_name": "BuildMate",
+  "welcome": "Welcome to BuildMate",
+  "wallet": "Wallet",
+  "escrow": "Escrow",
+  "topup": "Top-up",
+  "withdraw": "Withdraw",
+  "post_job": "Post Job",
+  "pay_for_post": "Pay ₹30 to post job",
+  "register_fee": "Registration Fee",
+  "pay": "Pay",
+  "jobs_nearby": "Jobs Nearby",
+  "chat": "Chat"
+}

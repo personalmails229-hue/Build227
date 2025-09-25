@@ -1,0 +1,16 @@
+{
+  "app_name": "बिल्डमेट",
+  "welcome": "बिल्डमेट में स्वागत है",
+  "login": "लॉगिन",
+  "register": "रजिस्टर",
+  "name": "नाम",
+  "phone": "फ़ोन",
+  "email": "ईमेल",
+  "city": "शहर",
+  "district": "जिला",
+  "state": "राज्य",
+  "submit": "जमा करें",
+  "settings": "सेटिंग्स",
+  "select_language": "भाषा चुनें",
+  "language_auto": "ऑटो-डिटेक्ट की भाषा: {}"
+}

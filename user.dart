@@ -1,0 +1,3 @@
+enum UserType { Labour, Contractor }
+enum SkillCategory { DailyLabour, Electrical, WoodWork, TilesGranite, Centring, Painting }
+class User { String id; String name; UserType type; SkillCategory? skill; String state; String district; String city; String phone; String email; bool isKycVerified; double dailyWage; double rating; User({required this.id, required this.name, required this.type, this.skill, required this.state, required this.district, required this.city, required this.phone, required this.email, this.isKycVerified=false, this.dailyWage=0, this.rating=5.0}); }
